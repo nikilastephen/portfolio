@@ -1,0 +1,155 @@
+/* Professional Color Palette */
+:root {
+    --main-blue: #0056b3;
+    --light-blue: #e7f1ff;
+    --dark-text: #212529;
+    --light-gray: #f8f9fa;
+    --white: #ffffff;
+    --border: #dee2e6;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: 'Inter', -apple-system, sans-serif;
+    background-color: var(--white);
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+/* Nav Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { font-size: 1.5rem; font-weight: 800; color: var(--dark-text); }
+.logo span { color: var(--main-blue); }
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin: 0 15px; }
+nav ul li a { text-decoration: none; color: var(--dark-text); font-weight: 500; transition: 0.3s; }
+nav ul li a:hover { color: var(--main-blue); }
+
+.nav-btn {
+    background: var(--main-blue);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* Hero Section */
+.hero {
+    padding: 100px 10%;
+    background: linear-gradient(135deg, var(--white) 0%, var(--light-blue) 100%);
+    text-align: center;
+}
+
+.hero h1 { font-size: 3rem; margin-bottom: 20px; }
+.blue-text { color: var(--main-blue); }
+
+.hero-btns .btn-primary {
+    background: var(--main-blue);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.hero-btns .btn-outline {
+    border: 2px solid var(--main-blue);
+    color: var(--main-blue);
+    padding: 10px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* Sections */
+.section { padding: 80px 10%; }
+.section-title { font-size: 2rem; margin-bottom: 40px; text-align: center; }
+.gray-bg { background-color: var(--light-gray); }
+
+/* Active Skill Pictures */
+.skills-showcase {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.skill-item img {
+    width: 60px;
+    height: 60px;
+    filter: grayscale(20%);
+    transition: 0.4s;
+}
+
+.skill-item img:hover {
+    transform: scale(1.2);
+    filter: grayscale(0%);
+}
+
+/* Resume Area with Sidebar */
+.resume-wrapper {
+    display: flex;
+    gap: 30px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.resume-sidebar {
+    width: 250px;
+    background: var(--light-gray);
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    border-right: 1px solid var(--border);
+}
+
+.side-link {
+    padding: 15px 25px;
+    text-decoration: none;
+    color: var(--dark-text);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.side-link:hover { background: var(--light-blue); color: var(--main-blue); }
+
+/* Right Content Area */
+.resume-main-content {
+    flex: 1;
+    padding: 40px;
+    height: 400px; /* Fixed height for internal scroll */
+    overflow-y: auto;
+}
+
+.res-box { margin-bottom: 50px; }
+.res-box h3 { border-bottom: 2px solid var(--main-blue); display: inline-block; margin-bottom: 15px; }
+
+.proj-card {
+    background: var(--light-gray);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+footer { text-align: center; padding: 40px; background: var(--dark-text); color: white; }
